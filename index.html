@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopEasy | Online Shopping Website Prototype</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d1b3e'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Arial' font-weight='bold' text-anchor='middle' fill='white'%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+
+    
+  </head>
+
+  <!-- =================================================================
+     HTML STRUCTURE
+================================================================== -->
+  <body>
+    <header>
+      <nav class="wrap nav" aria-label="Main navigation">
+        <a class="brand" href="#home"
+          ><i class="bi bi-bag-check-fill"></i>ShopEasy</a
+        >
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <i class="bi bi-list"></i>
+        </button>
+        <ul class="links" id="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#model">SDLC Model</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#prototype">Prototype</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Section 1: Hero -->
+      <section class="hero" id="home">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="eyebrow">Introduction to Software Engineering</span>
+            <h1>Online Shopping Website</h1>
+            <p class="sub">Assignment 01 — Interactive Prototype</p>
+            <p class="fa" lang="fa">
+              این وب‌سایت یک ارایهٔ تعاملی برای کار خانگی اول مضمون «مقدمه‌ای بر
+              انجنیری نرم‌افزار» است. هدف آن نشان دادن این است که چگونه با
+              استفاده از مدل Prototype می‌توان یک فروشگاه آنلاین را پیش از ساخت
+              نهایی، طراحی، آزمایش و بهتر کرد. این یک فروشگاه واقعی نیست، بلکه
+              یک نمونهٔ آموزشی است.
+            </p>
+            <a class="btn btn-primary" href="#about"
+              >Explore Project <i class="bi bi-arrow-down"></i
+            ></a>
+          </div>
+          <div class="facts">
+            <div><small>Store Name</small><strong>ShopEasy</strong></div>
+            <div>
+              <small>Selected SDLC Model</small><strong>Prototype Model</strong>
+            </div>
+            <div><small>Assignment</small><strong>Assignment 01</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: About Me (filled from PROFILE in the script) -->
+      <section class="block" id="about">
+        <div class="wrap reveal">
+          <div class="head">
+            <span class="eyebrow">The Developer</span>
+            <h2>About Me</h2>
+          </div>
+          <div class="card profile">
+            <img class="avatar" id="avatar" src="" alt="Profile avatar" />
+            <div>
+              <h3 id="pName"></h3>
+              <div class="info" id="pInfo"></div>
+              <div class="social" id="pSocial"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Model -->
+      <section class="block alt" id="model">
+        <div class="wrap">
+          <div class="head reveal">
+            <span class="eyebrow">SDLC Model Selection</span>
+            <h2>Why Prototype Model?</h2>
+            <p class="lead fa" lang="fa">
+              مدل Prototype به انکشاف‌دهندگان اجازه می‌دهد که ابتدا یک نسخهٔ
+              اولیه از سیستم بسازند، نظر کاربران را بگیرند، مشکلات را پیدا کنند
+              و طراحی را پیش از ساخت محصول نهایی بهتر سازند.
+            </p>
+          </div>
+          <div class="grid-2">
+            <article class="card reveal">
+              <h3>
+                <i class="bi bi-lightbulb"></i>What is the Prototype Model?
+              </h3>
+              <p class="fa" lang="fa">
+                مدل Prototype (نمونهٔ اولیه) یکی از مدل‌های چرخهٔ حیات انکشاف
+                نرم‌افزار (SDLC) است. در این مدل، قبل از ساخت سیستم کامل، یک
+                نمونهٔ ساده و قابل دیدن از آن ساخته می‌شود. کاربر نمونه را
+                امتحان می‌کند و نظر می‌دهد، سپس نمونه بارها اصلاح می‌شود تا
+                نیازمندی‌ها روشن شوند.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3>
+                <i class="bi bi-bullseye"></i>Why this model for ShopEasy?
+              </h3>
+              <ul class="fa" lang="fa">
+                <li>
+                  فروشگاه آنلاین به شدت به ظاهر و سهولت استفاده وابسته است.
+                </li>
+                <li>
+                  مشتریان معمولاً تا وقتی چیزی را نبینند، نیازهای خود را دقیق
+                  بیان نمی‌توانند.
+                </li>
+                <li>
+                  صفحات اصلی مانند ورود، محصول و تماس را می‌توان زودتر آزمایش
+                  کرد.
+                </li>
+                <li>
+                  تغییر دادن طرح در مرحلهٔ نمونه ارزان‌تر از تغییر دادن سیستم
+                  تکمیل‌شده است.
+                </li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3><i class="bi bi-graph-up-arrow"></i>Main Advantages</h3>
+              <ul class="fa" lang="fa">
+                <li>دریافت بازخورد کاربران از مراحل آغازین</li>
+                <li>شناسایی زودهنگام مشکلات و کمبودها</li>
+                <li>کاهش خطر ساختن چیزی که کاربر نمی‌خواهد</li>
+                <li>درک بهتر و مشترک از نیازمندی‌ها</li>
+                <li>رابط کاربری ساده‌تر و کاربرپسندتر</li>
+              </ul>
+            </article>
+            <article class="card reveal">
+              <h3><i class="bi bi-arrow-repeat"></i>Development Process</h3>
+              <div class="cycle">
+                <span>Requirements</span><i class="bi bi-arrow-right"></i
+                ><span>Design</span><i class="bi bi-arrow-right"></i
+                ><span>Prototype</span><i class="bi bi-arrow-right"></i
+                ><span>Evaluation</span><i class="bi bi-arrow-repeat"></i
+                ><span>Refinement</span><i class="bi bi-arrow-right"></i
+                ><span>Final Product</span>
+              </div>
+              <p class="note fa" lang="fa">
+                مراحل ساخت نمونه، ارزیابی و اصلاح تکرار می‌شوند تا زمانی که
+                کاربر از نمونه راضی شود.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Timeline (filled from STAGES in the script) -->
+      <section class="block" id="process">
+        <div class="wrap">
+          <div class="head reveal">
+            <span class="eyebrow">Five Stages</span>
+            <h2>Prototype Development Process</h2>
+            <p class="lead fa" lang="fa">
+              برای دیدن توضیح مفصل، روی هر مرحله کلیک کنید.
+            </p>
+          </div>
+          <div class="timeline reveal" id="timeline"></div>
+        </div>
+      </section>
+
+      <!-- Section 5: Prototype -->
+      <section class="block alt" id="prototype">
+        <div class="wrap">
+          <div class="head">
+            <span class="eyebrow">Interactive Mockups</span>
+            <h2>ShopEasy Website Prototype</h2>
+          </div>
+
+          <div class="banner">
+            <i class="bi bi-hand-index-thumb"></i>
+            <div>
+              <h3>Explore the Prototype</h3>
+              <p class="fa" lang="fa">
+                برای مشاهده توضیحات هر بخش، روی عناصر مختلف صفحات کلیک کنید. با
+                کلیک روی هر عنصر، پنجره‌ای باز می‌شود که وظیفه و کاربرد آن را به
+                زبان دری توضیح می‌دهد.
+              </p>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <div class="tabs" role="tablist" aria-label="Prototype pages">
+              <button
+                role="tab"
+                id="tab-home"
+                data-tab="home"
+                aria-controls="page-home"
+                aria-selected="true"
+              >
+                1. Home Page
+              </button>
+              <button
+                role="tab"
+                id="tab-login"
+                data-tab="login"
+                aria-controls="page-login"
+                aria-selected="false"
+              >
+                2. Login / Register
+              </button>
+              <button
+                role="tab"
+                id="tab-details"
+                data-tab="details"
+                aria-controls="page-details"
+                aria-selected="false"
+              >
+                3. Product Details
+              </button>
+              <button
+                role="tab"
+                id="tab-contact"
+                data-tab="contact"
+                aria-controls="page-contact"
+                aria-selected="false"
+              >
+                4. Contact Us
+              </button>
+            </div>
+            <label class="switch"
+              ><input type="checkbox" id="explainToggle" checked /> Explain
+              Mode</label
+            >
+          </div>
+          <p class="mode-hint fa" lang="fa" id="modeHint"></p>
+
+          <div class="page-head">
+            <h3 id="pageTitle">Home Page</h3>
+            <button class="btn btn-navy" id="aboutPage">
+              <i class="bi bi-info-circle"></i> About This Page
+            </button>
+          </div>
+
+          <div class="browser">
+            <div class="bar" aria-hidden="true">
+              <b></b><b></b><b></b
+              ><span id="url">https://www.shopeasy.example/home</span>
+            </div>
+            <div class="mock explain" id="mock">
+              <!-- Shared store navigation -->
+              <div class="s-nav">
+                <button class="s-logo" data-info="nav.logo" data-go="home">
+                  Shop<span>Easy</span>
+                </button>
+                <div class="s-links">
+                  <button data-info="nav.home" data-go="home">Home</button>
+                  <button data-info="nav.products" data-go="details">
+                    Products
+                  </button>
+                  <button data-info="nav.contact" data-go="contact">
+                    Contact
+                  </button>
+                  <button data-info="nav.login" data-go="login">Login</button>
+                </div>
+                <form
+                  class="s-search"
+                  data-info="nav.search"
+                  id="searchForm"
+                  role="search"
+                >
+                  <i class="bi bi-search"></i
+                  ><input
+                    id="search"
+                    type="search"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                    autocomplete="off"
+                  />
+                </form>
+                <button
+                  class="s-cart"
+                  data-info="nav.cart"
+                  data-action="cart"
+                  aria-label="Shopping cart"
+                >
+                  <i class="bi bi-cart3"></i><em id="cartCount">0</em>
+                </button>
+              </div>
+
+              <!-- Page 1: Home -->
+              <div
+                id="page-home"
+                class="page"
+                role="tabpanel"
+                aria-labelledby="tab-home"
+              >
+                <div class="s-hero" data-info="home.banner">
+                  <div>
+                    <h4>Shop smart.<br />Live easy.</h4>
+                    <p>New season essentials, delivered to your door.</p>
+                    <button
+                      class="btn btn-primary"
+                      data-info="home.shopNow"
+                      data-action="shopNow"
+                    >
+                      Shop Now
+                    </button>
+                  </div>
+                  <div id="heroArt"></div>
+                </div>
+                <div class="s-title">
+                  <span data-info="home.featured" tabindex="0"
+                    >Featured Products</span
+                  >
+                </div>
+                <div class="products" id="products"></div>
+              </div>
+
+              <!-- Page 2: Login / Registration -->
+              <div
+                id="page-login"
+                class="page auth"
+                role="tabpanel"
+                aria-labelledby="tab-login"
+                hidden
+              >
+                <form class="form-card" id="authForm" novalidate>
+                  <h4 id="authTitle">Welcome back</h4>
+                  <p id="authSub">Log in to your ShopEasy account.</p>
+                  <div class="field" data-info="login.email">
+                    <label for="email">Email</label>
+                    <input
+                      id="email"
+                      type="email"
+                      placeholder="you@example.com"
+                      autocomplete="off"
+                    />
+                    <small class="err"></small>
+                  </div>
+                  <div class="field" data-info="login.password">
+                    <label for="password">Password</label>
+                    <input
+                      id="password"
+                      type="password"
+                      placeholder="At least 6 characters"
+                      autocomplete="new-password"
+                    />
+                    <small class="err"></small>
+                  </div>
+                  <div class="row">
+                    <label class="check" data-info="login.remember"
+                      ><input type="checkbox" id="remember" /> Remember
+                      Me</label
+                    >
+                    <button
+                      type="button"
+                      class="text-link"
+                      data-info="login.forgot"
+                      data-action="forgot"
+                    >
+                      Forgot Password?
+                    </button>
+                  </div>
+                  <button
+                    type="submit"
+                    class="btn btn-primary full"
+                    data-info="login.button"
+                    id="authButton"
+                  >
+                    Login
+                  </button>
+                  <p class="center">
+                    <span id="swapText">New to ShopEasy?</span>
+                    <button
+                      type="button"
+                      class="text-link"
+                      data-info="login.register"
+                      data-action="swap"
+                      id="swap"
+                    >
+                      Register
+                    </button>
+                  </p>
+                </form>
+              </div>
+
+              <!-- Page 3: Product Details -->
+              <div
+                id="page-details"
+                class="page"
+                role="tabpanel"
+                aria-labelledby="tab-details"
+                hidden
+              >
+                <div class="detail">
+                  <div
+                    class="big"
+                    data-info="details.image"
+                    tabindex="0"
+                    id="dImage"
+                  ></div>
+                  <div>
+                    <h4>
+                      <span
+                        data-info="details.name"
+                        tabindex="0"
+                        id="dName"
+                      ></span>
+                    </h4>
+                    <div class="stars" data-info="details.rating" tabindex="0">
+                      <i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-fill"></i
+                      ><i class="bi bi-star-half"></i
+                      ><small id="dRating"></small>
+                    </div>
+                    <br />
+                    <span
+                      class="price"
+                      data-info="details.price"
+                      tabindex="0"
+                      id="dPrice"
+                    ></span>
+                    <span
+                      class="desc"
+                      data-info="details.description"
+                      tabindex="0"
+                      id="dDesc"
+                    ></span>
+                    <div
+                      class="options"
+                      data-info="details.options"
+                      id="dOptions"
+                    ></div>
+                    <div class="buy">
+                      <div class="qty" data-info="details.quantity">
+                        <button
+                          type="button"
+                          data-action="minus"
+                          aria-label="Decrease quantity"
+                        >
+                          −
+                        </button>
+                        <output id="qty" aria-live="polite">1</output>
+                        <button
+                          type="button"
+                          data-action="plus"
+                          aria-label="Increase quantity"
+                        >
+                          +
+                        </button>
+                      </div>
+                      <button
+                        class="btn btn-primary"
+                        data-info="details.add"
+                        data-action="addDetail"
+                      >
+                        <i class="bi bi-cart-plus"></i> Add to Cart
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Page 4: Contact Us -->
+              <div
+                id="page-contact"
+                class="page"
+                role="tabpanel"
+                aria-labelledby="tab-contact"
+                hidden
+              >
+                <div class="contact">
+                  <form class="form-card" id="contactForm" novalidate>
+                    <h4>Contact Us</h4>
+                    <p>We usually reply within one business day.</p>
+                    <div class="field" data-info="contact.name">
+                      <label for="cName">Name</label
+                      ><input id="cName" placeholder="Your name" /><small
+                        class="err"
+                      ></small>
+                    </div>
+                    <div class="field" data-info="contact.email">
+                      <label for="cEmail">Email</label
+                      ><input
+                        id="cEmail"
+                        type="email"
+                        placeholder="you@example.com"
+                      /><small class="err"></small>
+                    </div>
+                    <div class="field" data-info="contact.subject">
+                      <label for="cSubject">Subject</label
+                      ><input
+                        id="cSubject"
+                        placeholder="How can we help?"
+                      /><small class="err"></small>
+                    </div>
+                    <div class="field" data-info="contact.message">
+                      <label for="cMessage">Message</label
+                      ><textarea
+                        id="cMessage"
+                        rows="4"
+                        placeholder="Write at least 10 characters"
+                      ></textarea
+                      ><small class="err"></small>
+                    </div>
+                    <button
+                      type="submit"
+                      class="btn btn-primary full"
+                      data-info="contact.send"
+                    >
+                      Send Message
+                    </button>
+                    <p class="success" id="success" role="status" hidden>
+                      <i class="bi bi-check-circle-fill"></i> Your message was
+                      sent successfully! (Demo)
+                    </p>
+                  </form>
+                  <div class="side">
+                    <h4>Contact Information</h4>
+                    <button
+                      type="button"
+                      class="c-item"
+                      data-info="contact.address"
+                    >
+                      <i class="bi bi-geo-alt"></i>Herat, Afghanistan
+                    </button>
+                    <button
+                      type="button"
+                      class="c-item"
+                      data-info="contact.phone"
+                    >
+                      <i class="bi bi-telephone"></i>+93 700 000 000
+                    </button>
+                    <button
+                      type="button"
+                      class="c-item"
+                      data-info="contact.mail"
+                    >
+                      <i class="bi bi-envelope"></i>support@shopeasy.example
+                    </button>
+                    <div class="c-social" data-info="contact.social">
+                      <button
+                        type="button"
+                        data-action="social"
+                        aria-label="Instagram"
+                      >
+                        <i class="bi bi-instagram"></i>
+                      </button>
+                      <button type="button" data-action="social" aria-label="X">
+                        <i class="bi bi-twitter-x"></i>
+                      </button>
+                      <button
+                        type="button"
+                        data-action="social"
+                        aria-label="WhatsApp"
+                      >
+                        <i class="bi bi-whatsapp"></i>
+                      </button>
+                      <button
+                        type="button"
+                        data-action="social"
+                        aria-label="Facebook"
+                      >
+                        <i class="bi bi-facebook"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="s-footer" data-info="nav.footer" tabindex="0">
+                <span>© <span class="year"></span> ShopEasy</span
+                ><span>About · Privacy · Help Center</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Conclusion -->
+      <section class="block" id="conclusion">
+        <div class="wrap">
+          <div class="head reveal">
+            <span class="eyebrow">Wrap Up</span>
+            <h2>Conclusion</h2>
+          </div>
+          <div class="summary" style="margin-top: 28px">
+            <article class="card reveal">
+              <h3><i class="bi bi-journal-text"></i>Project Summary</h3>
+              <p class="fa" lang="fa">
+                در این پروژه، نمونهٔ اولیهٔ فروشگاه آنلاین ShopEasy با چهار
+                صفحهٔ اصلی طراحی شد و مدل Prototype همراه با مراحل آن توضیح داده
+                شد.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3><i class="bi bi-window"></i>What It Demonstrates</h3>
+              <p class="fa" lang="fa">
+                این نمونه نشان می‌دهد که کاربر چگونه محصولات را می‌بیند، وارد
+                حساب می‌شود، جزئیات محصول را بررسی می‌کند، آن را به سبد
+                می‌افزاید و با فروشگاه تماس می‌گیرد.
+              </p>
+            </article>
+            <article class="card reveal">
+              <h3><i class="bi bi-check2-circle"></i>Why It Fits</h3>
+              <p class="fa" lang="fa">
+                چون فروشگاه آنلاین مستقیماً با کاربر سر و کار دارد، گرفتن
+                بازخورد از روی نمونه، پیش از ساخت Backend و پایگاه داده، از
+                اشتباهات پرهزینه جلوگیری می‌کند.
+              </p>
+            </article>
+          </div>
+          <div class="card final reveal">
+            <p class="fa" lang="fa">
+              در نتیجه، مدل Prototype کمک می‌کند که ایده‌ها زودتر به شکل قابل
+              دیدن درآیند و محصول نهایی بر اساس نیازهای واقعی کاربران ساخته شود.
+              این کار خانگی نشان داد که انجنیری نرم‌افزار تنها کدنویسی نیست،
+              بلکه شناخت درست نیازها، طراحی، ارزیابی و بهبود مداوم نیز بخش مهم
+              آن است.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div>
+          <strong>ShopEasy</strong>
+          <span>Introduction to Software Engineering · Assignment 01</span
+          ><br />
+          <span id="footName"></span>
+        </div>
+        <a class="btn" href="#home"
+          >Back to Top <i class="bi bi-arrow-up"></i
+        ></a>
+      </div>
+    </footer>
+
+    <!-- Reusable modal -->
+    <dialog id="modal" aria-labelledby="mTitle">
+      <div class="m-head">
+        <div>
+          <small id="mKind"></small>
+          <h3 id="mTitle"></h3>
+        </div>
+        <button type="button" data-close aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+      <div class="m-body fa" lang="fa" id="mBody"></div>
+      <div class="m-foot">
+        <button type="button" class="btn btn-navy" data-close autofocus>
+          بستن
+        </button>
+        <button type="button" class="btn btn-ghost" id="mDemo" hidden></button>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js">
+    </script>
+  </body>
+</html>
